@@ -1,3 +1,4 @@
+scriptencoding utf-8
 " vim-ai — core functions
 " Thin, honest shell over the local `kob` CLI: detect the project root,
 " invoke kob, render the result in a scratch split.

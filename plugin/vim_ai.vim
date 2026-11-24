@@ -1,3 +1,4 @@
+scriptencoding utf-8
 " vim-ai — K-AIDF integration for Vim
 " A Vim front-end for the local `kob` CLI (K-AIDF framework).
 " Developed with K-AIDF itself; see README.md and docs/.
